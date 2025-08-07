@@ -1,0 +1,2 @@
+function cleanUpProject()
+clear
