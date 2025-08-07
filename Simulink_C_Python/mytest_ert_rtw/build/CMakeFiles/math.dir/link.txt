@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC   -shared -Wl,-soname,libmytest.so.1 -o libmytest.so.1.0.0 CMakeFiles/math.dir/CMakeFiles/3.16.3/CompilerIdC/CMakeCCompilerId.c.o CMakeFiles/math.dir/mytest.c.o   -L/usr/local/MATLAB/R2024b/bin/glnxa64  -Wl,-rpath,/usr/local/MATLAB/R2024b/bin/glnxa64: -lmwmathutil -lmx -lmex -lut -lpthread -lmwmathutil -lmx -lmex -lut -lpthread -lmwmathutil -lmx -lmex -lut 

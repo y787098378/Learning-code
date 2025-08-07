@@ -1,0 +1,1 @@
+var reportPages = [["Summary","mytest_survey.html"],["Subsystem Report","mytest_subsystems.html"],["Code Interface Report","mytest_interface.html"],["Traceability Report","mytest_trace.html"],["Static Code Metrics Report","mytest_metrics.html"],["Code Replacements Report","mytest_replacements.html"],["Coder Assumptions","mytest_coderassumptions.html"]];
